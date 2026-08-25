@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Double Doors Reborn - synced double doors, trapdoors & fence gates. §7/function doubledoors:load",
+    "min_format": [107, 1],
+    "max_format": [107, 1]
+  }
+}

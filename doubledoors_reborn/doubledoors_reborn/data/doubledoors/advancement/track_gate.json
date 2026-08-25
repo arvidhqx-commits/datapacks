@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "#doubledoors:gate"
+      }
+    }
+  },
+  "rewards": {
+    "function": "doubledoors:internal/gate/on_place"
+  }
+}

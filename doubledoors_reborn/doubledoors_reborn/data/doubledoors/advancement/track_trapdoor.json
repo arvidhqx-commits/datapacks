@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "#doubledoors:trapdoor"
+      }
+    }
+  },
+  "rewards": {
+    "function": "doubledoors:internal/trapdoor/on_place"
+  }
+}

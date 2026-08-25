@@ -1,0 +1,12 @@
+execute if block ~ ~ ~ minecraft:oak_fence_gate run function doubledoors:internal/gate/spawn {id:"oak_fence_gate"}
+execute if block ~ ~ ~ minecraft:spruce_fence_gate run function doubledoors:internal/gate/spawn {id:"spruce_fence_gate"}
+execute if block ~ ~ ~ minecraft:birch_fence_gate run function doubledoors:internal/gate/spawn {id:"birch_fence_gate"}
+execute if block ~ ~ ~ minecraft:jungle_fence_gate run function doubledoors:internal/gate/spawn {id:"jungle_fence_gate"}
+execute if block ~ ~ ~ minecraft:acacia_fence_gate run function doubledoors:internal/gate/spawn {id:"acacia_fence_gate"}
+execute if block ~ ~ ~ minecraft:dark_oak_fence_gate run function doubledoors:internal/gate/spawn {id:"dark_oak_fence_gate"}
+execute if block ~ ~ ~ minecraft:mangrove_fence_gate run function doubledoors:internal/gate/spawn {id:"mangrove_fence_gate"}
+execute if block ~ ~ ~ minecraft:cherry_fence_gate run function doubledoors:internal/gate/spawn {id:"cherry_fence_gate"}
+execute if block ~ ~ ~ minecraft:bamboo_fence_gate run function doubledoors:internal/gate/spawn {id:"bamboo_fence_gate"}
+execute if block ~ ~ ~ minecraft:crimson_fence_gate run function doubledoors:internal/gate/spawn {id:"crimson_fence_gate"}
+execute if block ~ ~ ~ minecraft:warped_fence_gate run function doubledoors:internal/gate/spawn {id:"warped_fence_gate"}
+execute if block ~ ~ ~ minecraft:pale_oak_fence_gate run function doubledoors:internal/gate/spawn {id:"pale_oak_fence_gate"}

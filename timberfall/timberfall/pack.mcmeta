@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "TimberFall - chop a whole tree by mining one log with an axe. §7/function timberfall:toggle",
+    "min_format": [107, 1],
+    "max_format": [107, 1]
+  }
+}
