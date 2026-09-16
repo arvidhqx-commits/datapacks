@@ -8,8 +8,8 @@ Der Kategorie-Führer "Double Doors" (54k Downloads) ist seit 2023 auf 1.20.1 ei
 
 ## Kompatibilität
 
-- Minecraft Java Edition **26.2** (Data Pack Format `107.1`, `min_format`/`max_format` = `[107,1]`)
-- Getestet auf Paper 26.2
+- Minecraft Java Edition **26.2 und 26.3** (Data Pack Format `107.1` bis `121.0`; ein Pack für beide)
+- Getestet auf Paper 26.2 und 26.3 (26.3 seit 16.09.2026, einen Tag nach dem Release)
 - Unterstützt: alle 12 Holztüren + Eisentür + 8 Kupfertür-Varianten (inkl. gewachst), analog bei Falltüren; alle 12 Holz-Zauntore.
 
 ## Installation

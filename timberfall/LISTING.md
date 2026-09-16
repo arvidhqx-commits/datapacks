@@ -4,7 +4,7 @@
 **Kurzbeschreibung:** Fälle einen ganzen Baum mit einem Hieb — jede Axt, keine Mods, ein Datapack.
 **Kategorien:** Utility, Adventure
 **Loader:** Data Pack
-**Unterstützte Minecraft-Version:** 26.2 (Data Pack Format 107.1)
+**Unterstützte Minecraft-Version:** 26.2 und 26.3 (Data Pack Format 107.1–121.0)
 
 ## Beschreibung
 

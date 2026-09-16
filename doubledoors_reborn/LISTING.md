@@ -4,7 +4,7 @@
 **Kurzbeschreibung:** Doppeltüren, -falltüren und -zauntore öffnen und schließen synchron — auch mit Redstone.
 **Kategorien:** Utility, Decoration
 **Loader:** Data Pack
-**Unterstützte Minecraft-Version:** 26.2 (Data Pack Format 107.1)
+**Unterstützte Minecraft-Version:** 26.2 und 26.3 (Data Pack Format 107.1–121.0)
 
 ## Beschreibung
 

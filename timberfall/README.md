@@ -8,8 +8,8 @@ Der Kategorie-Führer "Timber" (413k Downloads) läuft nicht auf 1.26.x und ist 
 
 ## Kompatibilität
 
-- Minecraft Java Edition **26.2** (Data Pack Format `107.1`, `min_format`/`max_format` = `[107,1]`)
-- Getestet auf Paper 26.2
+- Minecraft Java Edition **26.2 und 26.3** (Data Pack Format `107.1` bis `121.0`; ein Pack für beide, die 26.3-Prädikatform liegt als Overlay `v121/` bei)
+- Getestet auf Paper 26.2 und 26.3 (26.3 seit 16.09.2026, einen Tag nach dem Release)
 
 ## Installation
 
